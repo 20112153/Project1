@@ -1,0 +1,197 @@
+
+
+ul {
+	list-style-type:none;
+  text-align: center;
+}
+
+a:link {
+	font-weight: bold;
+  text-decoration: none;
+}
+
+
+
+a:hover {
+   text-decoration:underline;
+   color: white;
+   background-color: red;
+}
+
+a:active {
+   color: orange;
+   background-color: navy;
+}
+
+ 
+
+body, html {
+   margin:0;
+   padding:0;
+   width:100%;
+   height:100%;
+ } 
+ 
+ body {
+  
+   font-family: Verdana, Helvetica, Arial, sans-serif;
+   background-color: lightsalmon;
+   line-height: 125%;
+ }
+
+
+ #container {
+   width: 80%;
+   margin: 0 auto;
+}
+
+
+
+
+
+.decor {
+   color: olive;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   letter-spacing: 0.05em;
+}
+
+p a:link, a:visited {
+   color: gray;
+   text-decoration: none;
+}
+
+p a:hover {
+   text-decoration:none;
+   
+}
+
+
+
+nav ul {
+	list-style-type:none;
+  padding: 0;
+  
+}
+
+nav ul li {
+  flex: 1;
+  
+}
+
+nav ul li a {
+  padding: 10px 20px;
+  text-align: center; 
+  width: 25%;
+  box-sizing: border-box;
+}
+
+nav ul li a:link, nav ul li a:visited {
+  background-color: sandybrown;
+  color: #b7410e;
+  text-decoration: none;
+  }
+  
+nav ul li a:hover, nav ul li a:active {
+    background-color: peachpuff;
+}
+
+p  {
+   color: red;
+}
+
+header {
+  margin:0;
+  padding:0 !important;
+  background-color:bisque;
+  
+}
+
+h1 {
+  background-image: url("../images/retro.jpg");
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-style: bold;
+  font-size: x-large;
+  color: forestgreen;
+  padding-top: 2em;
+  padding-bottom: .2em;
+  padding-left: .4em;
+  margin: 0;
+}
+
+h2 {
+  padding-top:.5em;
+  color: brown;
+  font-size: 130%;
+  font-weight: normal;
+}
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Helvetica, Arial, sans-serif;
+}
+
+#content {
+	display: flex;
+}
+
+nav {
+  background-image: url("../images/retro.jpg");
+  background-color: lightcoral;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  color: red;
+}
+
+main {
+  flex:5;
+  margin-left: 10px;
+}
+
+nav ul li  {
+   padding: 10px 20px;
+ }
+
+
+
+ 
+
+
+
+ img.feature {
+   float:right;
+   margin-left: 1%;
+ }
+
+ h3 {
+  font-size: x-large;
+  font-style: italic;
+  color: crimson;
+  padding-top: 2em;
+  padding-bottom: .2em;
+  padding-left: .4em;
+  margin: 0;
+}
+li {color: forestgreen;
+}
+
+.bgr {
+  background-image: url('images/arc.jpg');
+  background-size: cover;background-position: center;
+  background-repeat: no-repeat;
+}
+
+#tagline{
+  color: cyan;
+  background: peachpuff;
+  background-image: url("../images/retro.jpg");
+   font-style: italic;
+   font-family: monospace;
+   border-top: 3px solid red;
+   border-bottom: 3px solid red;
+   padding-top: .2em;
+   padding-bottom: .2em;
+   padding-left: .8em;
+   margin: 0;
+}
+
